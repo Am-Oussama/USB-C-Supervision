@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Local secrets and logs
+.env
+*.log
+
+# Node-RED credentials (never commit)
+flows_cred.json
+*_cred.json
+
+# OS / editor
+.DS_Store
+.vscode/
