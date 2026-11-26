@@ -291,4 +291,4 @@ The following values are orders of magnitude derived from the USB 2.0 specificat
 
 ## Author
 
-Oussema Amri
+Oussama Amri
